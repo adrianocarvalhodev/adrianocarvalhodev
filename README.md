@@ -2,10 +2,6 @@
 
 ###
 
-<h2 data-importer="text" align="left"></h2>
-
-###
-
 <p data-importer="text" align="left">I'm a Full Stack Developer focused on Java and Spring Boot, passionate about technology and software development. I have knowledge of REST API development, databases, and web applications. I'm currently seeking my first professional opportunity in software development, eager to apply my knowledge, gain experience, and continuously grow as a developer.</p>
 
 ###
