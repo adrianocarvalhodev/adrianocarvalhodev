@@ -6,7 +6,7 @@
 
 ###
 
-<p data-importer="text" align="left">TECNOLOG</p>
+<p data-importer="text" align="left">TECNOLOGIES</p>
 
 ###
 
@@ -28,7 +28,7 @@
 
 ###
 
-<p data-importer="text" align="left">TECNOLOG</p>
+<p data-importer="text" align="left">SOCIAL MEDIA</p>
 
 ###
 
