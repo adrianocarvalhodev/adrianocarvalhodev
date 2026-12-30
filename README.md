@@ -4,6 +4,11 @@
 
 <p data-importer="text" align="left">I'm a Full Stack Developer focused on Java and Spring Boot, passionate about technology and software development. I have knowledge of REST API development, databases, and web applications. I'm currently seeking my first professional opportunity in software development, eager to apply my knowledge, gain experience, and continuously grow as a developer.</p>
 
+###
+
+<p data-importer="text" align="left">TECNOLOGIES</p>
+
+###
 
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
@@ -20,12 +25,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
 </div>
-
-###
-
-<p data-importer="text" align="left">SOCIAL MEDIA</p>
-
-###
 
 <p align="left">
 <a href="https://www.linkedin.com/in/seu-perfil/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;
