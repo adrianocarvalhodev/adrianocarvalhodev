@@ -6,8 +6,6 @@
 
 ###
 
-<p data-importer="text" align="left">TECNOLOGIES</p>
-
 ###
 
 <div data-importer="techs" align="left">
