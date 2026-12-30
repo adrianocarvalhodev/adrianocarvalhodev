@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">TECNOLOGIES</p>
+<p data-importer="text" align="left">TECNOLOG</p>
 
 ###
 
@@ -24,11 +24,15 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
 </div>
 
 ###
 
-<p data-importer="text" align="left">SOCIAL MEDIA</p>
+<p data-importer="text" align="left">TECNOLOG</p>
 
 ###
 
