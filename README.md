@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="left">Full Stack: Java | Spring Boot | React | SQL</h1>
+<h2 data-importer="text" align="left">Full Stack: Java | Spring Boot | React | SQL</h2>
 
 ###
 
