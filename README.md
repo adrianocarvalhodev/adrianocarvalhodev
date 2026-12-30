@@ -2,15 +2,15 @@
 
 ###
 
-<h2 data-importer="text" align="left">About me</h2>
+<h2 data-importer="text" align="left"></h2>
 
 ###
 
-<p data-importer="text" align="left">✨ Creating bugs since ...<br>📚 I'm currently learning ...<br>🎯 Goals: ...<br>🎲 Fun fact: ...</p>
+<p data-importer="text" align="left">I'm a Full Stack Developer focused on Java and Spring Boot, passionate about technology and software development. I have knowledge of REST API development, databases, and web applications. I'm currently seeking my first professional opportunity in software development, eager to apply my knowledge, gain experience, and continuously grow as a developer.</p>
 
 ###
 
-<p data-importer="text" align="left">TECHNOLOGIES</p>
+<p data-importer="text" align="left">TECNOLOG</p>
 
 ###
 
@@ -25,5 +25,9 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
 </div>
+
+###
+
+<p data-importer="text" align="left">TECNOLOG</p>
 
 ###
